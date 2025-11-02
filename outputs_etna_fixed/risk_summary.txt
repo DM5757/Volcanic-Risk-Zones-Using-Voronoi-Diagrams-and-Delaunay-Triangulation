@@ -1,0 +1,23 @@
+==================================
+ RISK ASSESSMENT SUMMARY (Global) 
+==================================
+
+TOP 3 HIGHEST RISK CITIES:
+- Acireale → Etna (21.1 km, Risk: 2.4/10)
+- Taormina → Etna (27.7 km, Risk: 1.8/10)
+- Catania → Etna (28.1 km, Risk: 1.8/10)
+
+CITIES BY RISK ZONE:
+- Critical (<10 km): 0  | (none)
+- High (10–30 km):  3   | Acireale, Taormina, Catania
+- Moderate (30–60): 1 | Messina
+- Low (≥60 km):     4    | Enna, Siracusa, Ragusa, Palermo
+
+VOLCANIC NETWORK ANALYSIS (Delaunay):
+- Total edges: 8
+- Shared risk corridors (≤ threshold): 4
+- Corridor pairs:
+    • Vesuvius ↔ Campi Flegrei (24.4 km)
+    • Stromboli ↔ Vulcano (Aeolian) (50.1 km)
+    • Etna ↔ Vulcano (Aeolian) (71.2 km)
+    • Etna ↔ Stromboli (118.2 km)
